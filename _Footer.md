@@ -1,9 +1,3 @@
 <footer>
-    {% if site.inc_before_footer %}
-    {% include {{ site.inc_before_footer }} %}
-    {% endif %}
-
-    {% if site.inc_after_footer %}
-    {% include {{ site.inc_after_footer }} %}
-    {% endif %}
+    pydroscape 2019
 </footer>
