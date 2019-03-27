@@ -4,8 +4,8 @@ Welcome to the pydroscape wiki.
 1. [Install `pydroscape`][1]
 1. [About `pydroscape`s Functions][2]
 1. Detailed function descriptions
-   * [Plotting][3]
-   * [Workbook editing][4]
+   * [Plotting with `e_plot`][3]
+   * [Workbook editing with `e_xlsx`][4]
 
 [1]: https://github.com/sschwindt/pydroscape/wiki/Installation
 [2]: https://github.com/sschwindt/pydroscape/wiki/Functions
