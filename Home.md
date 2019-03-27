@@ -1,10 +1,15 @@
 Welcome to the pydroscape wiki. 
 
 ### Navigate this page:
-1. [Install `pydroscape`](Install)
-1. [About `pydroscape`s Functions](Functions)
+1. [Install `pydroscape`][1]
+1. [About `pydroscape`s Functions][2]
 1. Detailed function descriptions
- * [Plotting](Plot functions)
- * [Workbook editing](Workbook handling)
+   * [Plotting][3]
+   * [Workbook editing][4]
+
+[1]: https://github.com/sschwindt/pydroscape/wiki/Installation
+[2]: https://github.com/sschwindt/pydroscape/wiki/Functions
+[3]: https://github.com/sschwindt/pydroscape/wiki/Plot-functions
+[4]: https://github.com/sschwindt/pydroscape/wiki/Workbook-handling
 
 
