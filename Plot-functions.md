@@ -3,10 +3,18 @@ Module name: `pydroscape.e_plot`
 
 Requirements: `matplotlib`, `numpy`, `mplot3D`
 
-## Description 
+Recommended usage: `import pydroscape.e_plot as psp`
+***
+Table of Contents<br/>
+
+[Description](#descp)<br/>
+[Routines](#routp)<br/>
+[Example](#explp)
+***
+## <a name="descp"></a>Description 
 Plots all kind of data either on a simple x-y grid, heatmaps (2D surface maps), or in 3D using `matplotlib`. `e_plot` facilitates plotting with `matplotlib` with simple parameter definitions
 
-## Routines
+## <a name="routp"></a>Routines
 The `Plotter` class contains the following plotting routines:
 
 |Function   | Description   |
@@ -30,7 +38,7 @@ Depending on variable settings, every `make_...PLOT` function will show and save
 |PLOT TYPE SPECIFIC|`contour_interval_no = 10`<br/><br/>`heatmap_annotation = ''` STR of format: `'{x:.1f} t'`<br/><br/>`hist_class_numbers = 10` INT required for histogram plots<br/><br/>`stream_arrow_size = 2 `<br/> `stream_arrow_style = '-\|>' ` other options: `->, -, -[, <-, <->, <\|-\|>, ]-, ]-[, \|-\|` |
 
  
-## Usage (example)
+## <a name="explp"></a>Usage (example)
 
 ```python
 import pydroscape.e_plot as psp
@@ -52,7 +60,9 @@ a_plot.save_fig_dir = 'D:/this_is_where_I_store/fruits.png'  # name of the heatm
 a_plot.make_heatmap(a_workbook_data_matrix, x_data_labels, y_data_labels)  # creates and saves the heatmap
 
 ```
+A full example for plotting a heatmap is provided with the application [examples][4].
 
 [1]: https://matplotlib.org/gallery/images_contours_and_fields/image_annotated_heatmap.html
 [2]: http://matplotlib.org/users/colormaps.html
 [3]: https://matplotlib.org/api/_as_gen/matplotlib.pyplot.legend.html#matplotlib.pyplot.legend
+[4]: https://github.com/sschwindt/pydroscape/tree/master/examples/plot_xlsx_heatmap.py
