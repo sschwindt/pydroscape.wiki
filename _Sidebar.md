@@ -1,2 +1,8 @@
-Menu (<a href="https://sschwindt.github.io/pydroscape/">Home</a>)
+Menu
 
+***
+
+* [[Installation]]
+* [[Functions]]
+  - [[Plot-functions]]
+  - [[Workbook-handling]]
