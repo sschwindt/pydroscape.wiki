@@ -1,4 +1,4 @@
-# Workbook handling
+# `e_xlsx` reads and manipulates workbooks
 Module name: `pydroscape.e_xlsx`
 Recommended usage: `import pydroscape.e_xlsx as psx`
 
