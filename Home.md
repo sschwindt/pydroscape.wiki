@@ -1,3 +1,10 @@
-Welcome to the pydroscape wiki!
+Welcome to the pydroscape wiki. 
 
-The wiki is currently under construction. Please be patient with the descriptions.
+### Navigate this page:
+1. [Install `pydroscape`](/Install)
+1. [About `pydroscape`s Functions](/Functions)
+1. Detailed function descriptions
+ * [Plotting](/Plot functions)
+ * [Workbook editing](/Workbook handling)
+
+
