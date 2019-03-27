@@ -1,5 +1,6 @@
-Welcome to the pydroscape wiki. 
-
+Welcome to the pydroscape wiki
+==============================
+**Table of Contents**
 1. [Install `pydroscape`][1]
 1. [About `pydroscape`s Functions][2]
 1. Detailed function descriptions
