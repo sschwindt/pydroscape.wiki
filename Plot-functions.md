@@ -1,4 +1,4 @@
-# Plotting
+# `e_plot` creates plots and figures
 Module name: `pydroscape.e_plot`
 
 ## Description 
