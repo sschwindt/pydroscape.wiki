@@ -1,6 +1,5 @@
 Welcome to the pydroscape wiki. 
 
-### Navigate this page:
 1. [Install `pydroscape`][1]
 1. [About `pydroscape`s Functions][2]
 1. Detailed function descriptions
