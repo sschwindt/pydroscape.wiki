@@ -7,9 +7,9 @@ Recommended usage: `import pydroscape.e_xlsx as psx`
 ***
 Table of Contents<br/>
 
-[Description](desc)<br/>
-[Routines](rout)<br/>
-[Example](expl)
+[Description](#desc)<br/>
+[Routines](#rout)<br/>
+[Example](#expl)
 ***
 ## <a name="desc"></a>Description 
 Reads and write data from and to workbooks (xls / xlsx files).
