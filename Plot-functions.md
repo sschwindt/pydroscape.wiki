@@ -1,5 +1,6 @@
 # `e_plot` creates plots and figures
 Module name: `pydroscape.e_plot`
+
 Requirements: `matplotlib`, `numpy`, `mplot3D`
 
 ## Description 
