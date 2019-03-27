@@ -1,7 +1,5 @@
-Menu
-
+Table of Contents
 ***
-
 * [[Installation]]
 * [[Functions]]
   - [[Plot-functions]]
