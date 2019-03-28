@@ -17,7 +17,7 @@ Caculates the minimum, maximum, mean, and standard deviation of rasters and the 
 ## <a name="routg"></a>Routines
 `e_geostat` contains the `GeoHandle` class with the following routines:
 
-|Function   | Description   |
+|FUNCTION    | Description   |
 |:-----------|:--------------|
 |`align_raster(raster2align_path, *args)`| Aligns an input raster (`raster2align_path`) with a reference raster (`psg.GeoHandle.reference_file`). The process includes alignment of the input raster to the _x_ and _y_ coordinates, _Band_ type, _GeoTransformation_, and _Projection_ of the reference raster. The raster is saved in the raster input directory with the extension _a.tif_. The optional argument can be a string with the full path to the reference raster (should be in _tif_ format).|
 |`correlate_rasters(ras_1, ras_2, output_dir, *args, **kwargs)`| Calculates [Pearson's r][1] between `ras_1` and `ras_2`. `output_dir` is the direction where the function writes raster statistics in a textfile named _correlation\_spec.txt_. Optional keyword arguments (`kwargs`) are `normalize` and `spec`. `normalize` is a boolean variable that squeezes all raster data into values between 0.0 and 1.0 using a [sigmoid function][2] (default: `normalize=True`). `spec` is a string used in the name of the output textfile (default: `spec='c'`).|
