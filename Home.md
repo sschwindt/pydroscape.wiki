@@ -6,6 +6,7 @@ Welcome to the pydroscape wiki
 1. Detailed function descriptions
    * [Calculate raster statistics with `e_geostat`][5]
    * [Plotting with `e_plot`][3]
+   * [Process data (non-geo) with `e_data`][6]
    * [Workbook editing with `e_xlsx`][4]
 
 [1]: https://github.com/sschwindt/pydroscape/wiki/Installation
@@ -13,5 +14,6 @@ Welcome to the pydroscape wiki
 [3]: https://github.com/sschwindt/pydroscape/wiki/Plot-functions
 [4]: https://github.com/sschwindt/pydroscape/wiki/Workbook-handling
 [5]: https://github.com/sschwindt/pydroscape/wiki/Geostatistics
+[6]: https://github.com/sschwindt/pydroscape/wiki/Data-processing
 
 
