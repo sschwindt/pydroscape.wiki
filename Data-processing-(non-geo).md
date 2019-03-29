@@ -75,7 +75,7 @@ data_processor.make_meta_file(meta_data_dir)
 # set (linear) transformation coefficients for (voltage) signals
 p1_depth = [0.076, 0.114, 0.079, 0.078, 0.063]
 p2_depth = [-0.057, -0.100, -0.059, -0.054, 0.001]
-depth_calibration = np.array((5.317,4.075,5.572,5.858,8.975))  # voltage values for depth-probe signal normalization
+depth_calibration = np.array((9.15, 6.30 , 8.65, 8.72, 9.44))  # voltage values for depth-probe signal normalization
     
 p1_solid_q = 558.1
 p2_solid_q = -7.01
