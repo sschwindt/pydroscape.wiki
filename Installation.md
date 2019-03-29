@@ -1,9 +1,11 @@
-1. Clone pydroscape (or download as zip / tar.bz file). For cloning the repository:
+[Python Anaconda (3.x)][1] and the [Spyder IDE][2] are recommended for `pydroscape`.
+
+1. Clone pydroscape (or download as zip / tar.bz file).
 
  * Open Git Bash (Windows) or Terminal (Linux or Mac)
- * `cd` to the target directory (e.g., `D:/Python_Utils/`):
+ * `cd` to the target directory (e.g., on Windows, `D:/python_utils/`):
     ```
-    cd 'D:/Python_Utils/'
+    cd 'D:/python_utils/'
     git clone https://github.com/sschwindt/pydroscape
     cd pydroscape/
     ```
@@ -38,4 +40,5 @@
 5. Use `pydroscape` functions (`pye.e_...` see following pages)
 
 
-
+[1]: https://www.anaconda.com/distribution/
+[2]: https://www.spyder-ide.org/
