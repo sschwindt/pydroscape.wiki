@@ -38,16 +38,17 @@ For example, raw pump discharge was recorded in l/s starting at a certain time a
 
 
 The functions and variables are contained in _pydroscape/e\_data/_ with the following organization:
-|FILE| Description   | 
+
+|FILE  | Description   | 
 |:-----------|:--------------|                          
-|  *d\_utilities.py* | package with functions called at different levels in the code|
-|*d\_compute.py * |  inheriting computation classes from *d\_manipulate.py * and *d\_hydraulics.py *|
-|*d\_hydraulics.py * |hydraulic parameter calculation such as the Froude number|
-|*d\_manipulta.py * |raw data manipulation (processing) functions|
-|*d\_create\_meta\_data.py * |creation of Meta Data files|
-| *d\_launchrer.py * |call this functions to work with the code|
-|*d\_read\_data.py * | reads the Meta Data files and reads data in the datafiles into numpy arrays|
-|.cache |contains temporary user settings |     
+| _d\_utilities.py_ | package with functions called at different levels in the code|
+|_d\_compute.py_ |  inheriting computation classes from *d\_manipulate.py * and *d\_hydraulics.py *|
+|_d\_hydraulics.py_ |hydraulic parameter calculation such as the Froude number|
+|_d\_manipulta.py_ |raw data manipulation (processing) functions|
+|_d\_create\_meta\_data.py_ |creation of Meta Data files|
+|_d\_launchrer.py_ |call this functions to work with the code|
+|_d\_read\_data.py_ | reads the Meta Data files and reads data in the datafiles into numpy arrays|
+|_.cache_ |contains temporary user settings |     
  
 ## <a name="expld"></a>Usage (example)
 In the `e_data` syntax, information on the file system, data files and experiment parameters, as well as the description of the target output file layout is called *Meta Data*. These Meta Data are stored in one or more Meta Data files called $MetaData[\ldots].inp$. 
