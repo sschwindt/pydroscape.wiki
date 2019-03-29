@@ -14,6 +14,6 @@ Welcome to the pydroscape wiki
 [3]: https://github.com/sschwindt/pydroscape/wiki/Plot-functions
 [4]: https://github.com/sschwindt/pydroscape/wiki/Workbook-handling
 [5]: https://github.com/sschwindt/pydroscape/wiki/Geostatistics
-[6]: https://github.com/sschwindt/pydroscape/wiki/Data-processing
+[6]: https://github.com/sschwindt/pydroscape/wiki/Data-processing-(non-geo)
 
 
