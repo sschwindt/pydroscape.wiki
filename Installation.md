@@ -1,4 +1,4 @@
-[Python Anaconda (3.x)][1] and the [Spyder IDE][2] are recommended for `pydroscape`.
+[Python Anaconda (3.x)][1] and [Spyder IDE][2] are recommended for `pydroscape`.
 
 1. Clone pydroscape (or download as zip / tar.bz file).
 
