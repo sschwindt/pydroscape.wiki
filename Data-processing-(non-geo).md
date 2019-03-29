@@ -65,6 +65,7 @@ The meta data files also define the computation methods, which can be either *co
 Once launched, the code will ask for the experiment number to be analyzed. This number refers to a 5-digits experiment number (e.g., `psd.Launcher.no_exp = '00000'`). 
 ```python
 import os
+import numpy as np
 import pydroscape.e_data as psd
 meta_data_dir = os.getcwd() + '/sample_data/experiment_data/test_01809'
 data_processor = psd.Launcher()
