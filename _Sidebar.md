@@ -1,3 +1,6 @@
+[[Home]]
+
+***
 Table of Contents
 ***
 * [[Installation]]
