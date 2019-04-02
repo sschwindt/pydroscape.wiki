@@ -53,6 +53,7 @@ row_data = a_workbook.read_row_str(3, 'C')
 column_data = a_workbook.read_column('B', 4)
 a_workbook.close()
 ```
-A full example is provided with the application [examples][1].
+A full example is provided with application [example (1)][1] and [example (2)][2].
 
-[1]: https://github.com/sschwindt/pydroscape/tree/master/examples/transfer_txt_value2xlsx_matrix.py
+[1]: https://github.com/sschwindt/pydroscape/tree/master/examples/e_xlsx_example_1.py
+[2]: https://github.com/sschwindt/pydroscape/tree/master/examples/e_xlsx_example_2.py
