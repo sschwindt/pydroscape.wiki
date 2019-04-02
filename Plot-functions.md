@@ -65,4 +65,4 @@ A full example for plotting a heatmap is provided with the application [examples
 [1]: https://matplotlib.org/gallery/images_contours_and_fields/image_annotated_heatmap.html
 [2]: http://matplotlib.org/users/colormaps.html
 [3]: https://matplotlib.org/api/_as_gen/matplotlib.pyplot.legend.html#matplotlib.pyplot.legend
-[4]: https://github.com/sschwindt/pydroscape/tree/master/examples/plot_xlsx_heatmap.py
+[4]: https://github.com/sschwindt/pydroscape/tree/master/examples/e_plot_xlsx_heatmap.py
