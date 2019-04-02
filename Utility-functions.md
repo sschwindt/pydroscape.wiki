@@ -1,4 +1,4 @@
-# `f_utilities` contains useful functions
+# `f_utilities` contains some useful functions
 Module name: `pydroscape.f_utilities`
 
 Requirements: none
