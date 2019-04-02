@@ -5,4 +5,5 @@ Table of Contents
   - [[Data-processing-(non-geo)]]
   - [[Geostatistics]]
   - [[Plot-functions]]
+  - [[Utility-functions]]
   - [[Workbook-handling]]
