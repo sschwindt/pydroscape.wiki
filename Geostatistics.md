@@ -54,4 +54,4 @@ A full example for calculating raster statistics and the correlation between two
 
 [1]: https://en.wikipedia.org/wiki/Pearson_correlation_coefficient
 [2]: https://en.wikipedia.org/wiki/Sigmoid_function
-[3]: https://github.com/sschwindt/pydroscape/tree/master/examples/correlate_rasters.py
+[3]: https://github.com/sschwindt/pydroscape/tree/master/examples/e_geostat_example.py
