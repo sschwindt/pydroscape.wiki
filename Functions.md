@@ -4,5 +4,5 @@ Pydroscape uses logfiles to prompt calculation progress, which are typically sto
 All functionalities can be accessed from pydroscape:
 ```python
 import pydroscape as pye
-a_workbook = pye.e_...
+a = pye.e_...
 ```
