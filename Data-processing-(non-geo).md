@@ -96,4 +96,4 @@ data_processor.launch('01809', 3, meta_data_dir)
 A full example for processing data is provided with the application [examples][3].
 
 [1]: https://infoscience.epfl.ch/record/231182
-[3]: https://github.com/sschwindt/pydroscape/tree/master/examples/process_experiment_data.py
+[3]: https://github.com/sschwindt/pydroscape/tree/master/examples/e_data_processing_example.py
