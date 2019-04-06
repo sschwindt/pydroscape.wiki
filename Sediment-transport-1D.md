@@ -170,6 +170,8 @@ The program creates an *Excel* file named _MethodName.xlsx_ which is created in 
   *  **Incipient motion** - Discharges for incipient grain motion, based on  _D<sub>m</sub>_ of applied grain mixtures
   *  **Discharge analysis** - Solid discharge for input data (profiles, grain mixtures and discharges)
 
+_Note that `e_sed1d` exceptionally uses [`xlsxwriter`][10] as a pre-compiled alternative (no installation required) for writing the output workbooks. Future versions will switch to using [`e_xlsx`][11]._
+
 Usage
 ======
 
@@ -202,3 +204,5 @@ The full example for processing data is provided with the application [examples]
 [7]: https://naldc.nal.usda.gov/download/CAT86201017/PDF
 [8]: https://github.com/sschwindt/pydroscape/tree/master/examples/sample_data/text/sediment_calculation_1D/GrainData.csv
 [9]: http://www.basement.ethz.ch/
+[10]: https://xlsxwriter.readthedocs.io/
+[11]: https://github.com/sschwindt/pydroscape/wiki/Workbook-handling
