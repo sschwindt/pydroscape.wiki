@@ -133,7 +133,7 @@ The file ***HECRAS*.*csv*** needs to be prepared based on HEC-RAS data output an
 |Col. 15|  O| Froude \# Chl |  \[-\]|   Froude number of the channel (if 1: HEC-RAS computation error likely)|
 |Col. 16|  P| Frctn Slope |      \[m/m\]| Friction (energy) slope between two sections|
 
-The code xamples include an example [HECRAS.csv][2] file for a HEC-RAS assessment of a small Vanilla river.
+The code examples include an example [HECRAS.csv][2] file for an HEC-RAS assessment of a small Vanilla river.
 
 Grain data
 ----------
@@ -158,11 +158,13 @@ The file ***GrainData*.*csv*** may contain information about several sediment ty
 | _D<sub>m </sub>_ |     _value_ | \[m\] | _value_ | \[m\] |  \...     | 
 
 
+The code examples include an example [GrainData.csv][8] file from a Vanilla river.
+
 Output
 ======
 
 The program creates an *Excel* file named _MethodName.xlsx_ which is created in the same folder where the program is. If the same method is applied twice, the program will overwrite the existing file _MethodName.xlsx_.
-**Computation results: _MethodName.xlsx_**\
+**Computation results: _MethodName.xlsx_**
 
   *  **Summary** - List of input data
   *  **Incipient motion** - Discharges for incipient grain motion, based on  _D<sub>m</sub>_ of applied grain mixtures
