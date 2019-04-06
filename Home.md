@@ -18,6 +18,6 @@ Welcome to the pydroscape wiki
 [5]: https://github.com/sschwindt/pydroscape/wiki/Geostatistics
 [6]: https://github.com/sschwindt/pydroscape/wiki/Data-processing-(non-geo)
 [7]: https://github.com/sschwindt/pydroscape/wiki/Utility-functions
-[7]: https://github.com/sschwindt/pydroscape/wiki/Sediment-transport-1D
+[8]: https://github.com/sschwindt/pydroscape/wiki/Sediment-transport-1D
 
 
