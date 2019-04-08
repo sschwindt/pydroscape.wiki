@@ -43,6 +43,12 @@
    * Option 1: Define `C:\Program Files\QGIS 3.x\bin\python-qgis.bat` as Python interpreter with any IDE.
    * Option 2: Use Python Anaconda create a new environment with Anaconda Navigator. In that new environment, search for _qgis_ and install the package. _Note that installing _qgis_ in the base (root) environment will fail because of subversioning of packages used/incorporated in _qgis_, which are older than the ones installed in the regularly updated base environment._
 
+For installing additional packages to QGIS' `C:\Program Files\QGIS 3.x\bin\python-qgis.bat`, use the `OSGeo4W` Shell (`OSGeo4W` hosts Python environments for QGIS):
+
+ * Open OSGeo4W installer and type install python3-pip
+ * Open the OSGeo4W shell and type: `call C:\OSGeo4W64\bin\python-qgis.bat`
+ * In OSGeo4W shell type: `pip3 install PACKAGE   # e.g., pip3 install pandas`
+
 More information on running `qgis.core` in standalone Python scripts and troubleshooting with important `qgis` is provided on the [official QGIS website][4].
 
 ***
