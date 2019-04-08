@@ -41,7 +41,7 @@
 
 1. Use `qgis` in Python3:
    * Option 1: Define `C:\Program Files\QGIS 3.x\bin\python-qgis.bat` as Python interpreter with any IDE.
-   * Option 2: Use Python Anaconda create a new environment with Anaconda Navigator. In that new environment, search for_qgis_ and install the package. _Note that installing _qgis_ in the base (root) environment will fail because of subversioning of packages used/incorporated in _qgis_, which are older than the ones installed in the regularly updated base environment._
+   * Option 2: Use Python Anaconda create a new environment with Anaconda Navigator. In that new environment, search for _qgis_ and install the package. _Note that installing _qgis_ in the base (root) environment will fail because of subversioning of packages used/incorporated in _qgis_, which are older than the ones installed in the regularly updated base environment._
 
 More information on running `qgis.core` in standalone Python scripts and troubleshooting with important `qgis` is provided on the [official QGIS website][4].
 
