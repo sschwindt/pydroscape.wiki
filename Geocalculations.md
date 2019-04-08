@@ -54,16 +54,16 @@ The syntax for using QGIS' raster calculator differs from the licensed product o
 |`arcpy` function| Use in QGIS             | Description               | Example (QGIS)               |
 |:---------------|:------------------------|---------------------------|------------------------------|
 |`Con`            | `def Con (condition, true_value, false_value): return(condition * trueValue + (not_condition)*false_value)`    | The `Con` can be re-defined in QGIS by a new function that returns `true` when condition is true and `false otherwise. | `ras_out = ("ras1@1" > 12.3) * ("ras1@1"*0.4) + not("ras1@1">12.3) * ("ras1@1" /2)`|
-| `isNull`         | `Is Null`                                                    | Similar to `==` operator. May have to predefine Null as None or -9999                                             | `test_value is Null`            |
-| `Abs`            | `abs()` or `sqrt(value*value) `                                 | Some versions of QGIS may not support abs() in that case sqrt can be used                                      | `abs(in_ras@1)`                    |
-| `Exp`            | `exp()`                                                       | Import math; exp() gives the exponential of the input                                                            | `exp(in_ras@1)`                |
-| `Exp10 / Exp2`   | `10^(input)`                                                | Conventional math symbol is used in expression though python uses “10 **in”                                        | `10^(in_ras@1)`       |
-| `Int() /Float()` | `int() /float()`                                             | Import math                                                                                                          | `Int(in_ras@1)`                 |
-| `log`            | `log10()`                                                    |                                                                                                                      | `log10(in_ras@1)`            |
-| `power`         | `("in_ras@1"^ 2)`                                               | Raster is raised to the power n.                                                                                     | `(in_ras@1)^1/10`             |
-| `Round down`     | `floor()`                                                     | Rounding to the integer lesser than input                                                                            | `floor(in_ras@1/20000)`       |
-| `Round up`       | `ceil()`                                                      | Rounding to the integer greater than input                                                                           | `ceil(in_ras@1/20000)`         |
-| `SquareRoot`     | `squareroot()` / `sqrt()`                                            |                                                                                                                      | `squareroot(in_ras@1)`         |                                                                                                               
+| `isNull`         | `Is Null`                    | Similar to `==` operator. May have to predefine Null as None or -9999               | `test_value is Null`            |
+| `Abs`            | `abs()` or `sqrt("in_ras@1"*"in_ras@1")`  | Some versions of QGIS may not support `abs()`; in that case use `sqrt("in_ras@1"^2)`  | `abs("in_ras@1")`      |
+| `Exp`            | `exp()`      | `import math` is required; `exp()` returns the exponential of the input raster | `exp(in_ras@1)`  |
+| `Exp10 / Exp2`   | `10^(input)`  | Conventional math symbol is substituted and Python literally solves the expression `10 ** ("in_ras@1")`     | `10^(in_ras@1)`       |
+| `Int() /Float()` | `int() /float()`      | requires `import math` | `Int(in_ras@1)`                 |
+| `log`            | `log10()`   |            | `log10(in_ras@1)`            |
+| `power`         | `("in_ras@1"^n)`     | `in_ras@1` is raised to the power of n. | `(in_ras@1)^1/10`   |
+| `Round down`     | `floor()`    | Round to the next lower integer | `floor("in_ras@1"/100)`       |
+| `Round up`       | `ceil()`   | Round to the next higher integer | `ceil(in_ras@1/100)`         |
+| `SquareRoot`     | `squareroot()` / `sqrt()`  | | `squareroot(in_ras@1)`         |                                                                                                               
    
 4. Create an `e_geocalc.QgsHandle()` instance (e.g., `geo_container = psgc.QgsHandle()`)
 
