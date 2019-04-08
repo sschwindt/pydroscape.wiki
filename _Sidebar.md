@@ -21,4 +21,4 @@ Table of Contents
 [6]: https://github.com/sschwindt/pydroscape/wiki/Data-processing-(non-geo)
 [7]: https://github.com/sschwindt/pydroscape/wiki/Utility-functions
 [8]: https://github.com/sschwindt/pydroscape/wiki/Sediment-transport-1D
-[9]: https://github.com/sschwindt/pydroscape/wiki/Geocalculator
+[9]: https://github.com/sschwindt/pydroscape/wiki/Geocalculations
