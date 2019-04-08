@@ -12,7 +12,7 @@ Table of Contents<br/>
 [Example](#explg)
 ***
 ## <a name="descg"></a>Description 
-Caculates the minimum, maximum, mean, and standard deviation of rasters and the correlation coefficient ([Pearson's r][1]) between two rasters.
+Caculates the minimum, maximum, mean, and standard deviation of rasters and the correlation coefficient ([Pearson's r][1]) between two rasters. All `e_geostat` functions are also available in [`e_geocalc`][4], which inherits `e_gestat.GeoHandle`.
 
 ## <a name="routg"></a>Routines
 `e_geostat` contains the `GeoHandle` class with the following routines:
@@ -39,7 +39,9 @@ Caculates the minimum, maximum, mean, and standard deviation of rasters and the 
 |`reference_file`| String of the full directory of the reference raster that is used in the `psg.GeoHandle.align_raster(...)` and `psg.GeoHandle.set_reference_raster(...)` for raster alignment. The default value is `'empty'` and should be changed to, for example, `'D:/rasters/reference_ras.tif'` (use _.tif_ format).|
  
 ## <a name="explg"></a>Usage (example)
+_Note that if [`e_geocalc`][4] is imported in a script, there is no need to import `e_geostat` because `e_geocalc.QgsHandle` inherits `e_geostat.GeoHandle`._
 
+A simple application example of `e_geostat` only:
 ```python
 import pydroscape.e_geostat as psg
 
@@ -50,8 +52,10 @@ raster_2 = 'D:/rasters/raster_2.tif'
 geo_container.correlate_rasters(raster_1, raster_2, 'D:/rasters/output/', normalize=True, spec="test")
 
 ```
+
 A full example for calculating raster statistics and the correlation between two rasters is provided with the application [examples][3].
 
 [1]: https://en.wikipedia.org/wiki/Pearson_correlation_coefficient
 [2]: https://en.wikipedia.org/wiki/Sigmoid_function
 [3]: https://github.com/sschwindt/pydroscape/tree/master/examples/e_geostat_example.py
+[4]: https://github.com/sschwindt/pydroscape/wiki/Geocalculations
