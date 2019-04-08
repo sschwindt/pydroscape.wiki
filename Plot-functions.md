@@ -12,7 +12,7 @@ Table of Contents<br/>
 [Example](#explp)
 ***
 ## <a name="descp"></a>Description 
-Plots all kind of data either on a simple x-y grid, heatmaps (2D surface maps), or in 3D using `matplotlib`. `e_plot` facilitates plotting with `matplotlib` with simple parameter definitions
+Plots all kind of data either on a simple x-y grid, heatmaps (2D surface maps), or in 3D using `matplotlib`. `e_plot` facilitates plotting with `matplotlib` with simple parameter definitions. A less native but more powerful alternative for high-quality publication figures is [`veusz`][5].
 
 ## <a name="routp"></a>Routines
 The `Plotter` class contains the following plotting routines:
@@ -66,3 +66,4 @@ A full example for plotting a heatmap is provided with the application [examples
 [2]: http://matplotlib.org/users/colormaps.html
 [3]: https://matplotlib.org/api/_as_gen/matplotlib.pyplot.legend.html#matplotlib.pyplot.legend
 [4]: https://github.com/sschwindt/pydroscape/tree/master/examples/e_plot_xlsx_heatmap.py
+[5]: https://veusz.github.io/
