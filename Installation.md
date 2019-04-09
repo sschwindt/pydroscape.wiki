@@ -62,7 +62,7 @@ WINDOWS: For installing additional packages required for running pydroscape to Q
  * In the OSGeo4W Shell type: curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
     If downloading **get-pip.py** fails (certificate errors often occur) do the following:
     * Download **get-pip.py** manually from [https://bootstrap.pypa.io/get-pip.py][5] to a local folder (e.g., **D:/temp/get-pip.py**)
-    * Go to that folder in the OSGeo4W Shell (for example): `cd 'D:/temp/'`
+    * Go to that folder in the OSGeo4W Shell (for example): `cd D:\temp`
  * Install the pip wheel in OSGeo4W Shell: `python-qgis get-pip.py`
  * Install required packages for `pydroscape` by typing subsequently in the OSGeo4W Shell:
     * `pip install openpyxl`
