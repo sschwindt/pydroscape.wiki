@@ -56,7 +56,7 @@ geo_container.correlate_rasters(raster_1, raster_2, 'D:/rasters/output/', normal
 
 A full example for calculating raster statistics and the correlation between two rasters is provided with the application [examples][3].
 
-## <a name="directs"></a>Direct functions(example)
+## <a name="directs"></a>Direct functions
 `pydroscape` comes with built-in geospatial functions for converting vector (polygon, point or line shapefiles) to rasters (GeoTIFF), and vice versa. These functions are available as:
 
 * `pydroscape.raster2vector(src_raster, target_dir, dst_layername, field_name="gridcode")` where:
