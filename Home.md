@@ -11,7 +11,7 @@ Welcome to the pydroscape wiki
    * [`e_sed1d` calculates cross-section and reach-avaraged sediment transport based on 1D hydraulics][8]
    * [`e_xlsx` reads and writes workbooks][4]
    * [`f_utilities` provides useful functions for all purposes][7]
-   * [direct geospatial functions](https://github.com/sschwindt/pydroscape/wiki/Geocalculations#directs)
+   * [direct geospatial functions](https://github.com/sschwindt/pydroscape/wiki/Geostatistics#directs)
 
 [1]: https://github.com/sschwindt/pydroscape/wiki/Installation
 [2]: https://github.com/sschwindt/pydroscape/wiki/Functions
