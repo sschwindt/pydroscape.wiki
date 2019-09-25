@@ -10,6 +10,7 @@ Table of Contents<br/>
 [Description](#descg)<br/>
 [Routines](#routg)<br/>
 [Example](#explg)
+[Direct functions](#directs)
 ***
 ## <a name="descg"></a>Description 
 Caculates the minimum, maximum, mean, and standard deviation of rasters and the correlation coefficient ([Pearson's r][1]) between two rasters. All `e_geostat` functions are also available in [`e_geocalc`][4], which inherits `e_gestat.GeoHandle`.
@@ -54,6 +55,21 @@ geo_container.correlate_rasters(raster_1, raster_2, 'D:/rasters/output/', normal
 ```
 
 A full example for calculating raster statistics and the correlation between two rasters is provided with the application [examples][3].
+
+## <a name="directs"></a>Direct functions(example)
+`pydroscape` comes with built-in geospatial functions for converting vector (polygon, point or line shapefiles) to rasters (GeoTIFF), and vice versa. These functions are available as:
+
+* `pydroscape.raster2vector(src_raster, target_dir, dst_layername, field_name="gridcode")` where:
+   - src_raster: STR of full directory of a source raster
+   - target_dir: STR of the directory where the shapefile will be created
+   - dst_layername: STR of new shapefile name (without .shp ending)
+   - field_name: STR of fieldname for raster value storage
+* `pydroscape.vector2raster(input_shp, output_dir, output_raster_name, reference_raster, gdalformat='GTiff', burn_value=1)` where
+   - input_shp: STR of full directory to a shapefile
+   - output_raster: STR of full directory for the new raster
+   - reference_raster: STR of full directory to the reference image raster
+   - gdalformat: STR - either 'GTiff'
+   - burn_value: FLOAT / INT value for the output image pixels
 
 [1]: https://en.wikipedia.org/wiki/Pearson_correlation_coefficient
 [2]: https://en.wikipedia.org/wiki/Sigmoid_function
